@@ -1,0 +1,10 @@
+{
+  "name": "italie-lespouilles-2sem",
+  "version": "1.0.0",
+  "description": "Voyage Italie Les Pouilles 2 semaines",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1"
+  },
+  "license": "MIT",
+  "private": true
+}
