@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 270">
+  <defs>
+    <g id="palazzo">
+      <path fill="currentColor" d="M0 0h86v86H0z"/>
+      <path fill="#bd7956" d="m0 0-18 9v77H0z"/>
+      <path fill="#185166" d="M9 12h12v22H9zm27 0h12v22H36zm27 0h12v22H63zM9 52h12v22H9zm27 0h12v22H36zm27 0h12v22H63z"/>
+      <path stroke="#fff7d8" stroke-width="5" d="M-3 0h92M1 38h84"/>
+    </g>
+    <g id="lamp" fill="#113e52">
+      <path d="M-5 0h10L2-88h-4zm-2-93v-16l7-10 7 10v16l-7 9z"/>
+      <path d="M0-65q-20-2-20-17M0-65q20-2 20-17" stroke="#113e52" stroke-width="4" fill="none"/>
+      <path d="M-25-85v-14l5-7 5 7v14l-5 6zm40 0v-14l5-7 5 7v14l-5 6z"/>
+      <path fill="#ffe698" d="M-4-108h8v13h-8zm-19 10h6v12h-6zm40 0h6v12h-6z"/>
+    </g>
+  </defs>
+  <path fill="#86ced7" d="M0 0h500v270H0z"/>
+  <circle cx="356" cy="88" r="55" fill="#ffdc82"/>
+  <path fill="#fff4cf" d="m255 89 58-6 26-7 38 8 51 3zm-119-9 85-8 41 8z"/>
+  <path fill="#f4d5a2" d="M0 96h180v40h44V88h43v54h41v-25h100v41H0z"/>
+  <use href="#palazzo" y="86" color="#f4ab74"/>
+  <use href="#palazzo" transform="translate(91 106) scale(.75)" color="#fbd992"/>
+  <use href="#palazzo" transform="translate(189 113) scale(.62)" color="#ffefbf"/>
+  <path fill="#ffefce" d="M261 150V72l13-22 14 22v78z"/>
+  <path fill="#b55a43" d="m257 75 17-31 18 31z"/>
+  <path fill="#194c5e" d="M269 101V87a5 5 0 0 1 10 0v14z"/>
+  <path fill="#faf3d8" d="M0 152h500v20H0z"/>
+  <path fill="#268eaa" d="M0 161h500v109H0z"/>
+  <path fill="#64d1c4" d="m0 167 355 5-214 6 196 11-206-1 169 22-300 16zm363 116 137-62v49z"/>
+  <path fill="#fff5d3" d="m329 181 171-6-105 9zm-111 31 164-7-75 10zm-99 42 190-11-90 13z"/>
+  <path fill="#efbd83" d="m-5 154 349 5L-4 275z"/>
+  <path fill="#b57251" d="m-4 215 350-56L-4 275z"/>
+  <use href="#lamp" transform="translate(240 163) scale(.47)"/>
+  <use href="#lamp" transform="translate(169 174) scale(.72)"/>
+  <use href="#lamp" transform="translate(68 194) scale(1.15)"/>
+  <path fill="#fef7d8" d="M380 200h42v-88zm46-62v62h28z"/>
+  <path fill="#b74827" d="M373 204h87l-17 11h-59z"/>
+</svg>

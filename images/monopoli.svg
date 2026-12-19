@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 270">
+  <defs>
+    <g id="casa">
+      <path fill="#d19060" d="M-32 100V14L0 0v100z"/>
+      <path fill="currentColor" d="M0 0h88v106H0z"/>
+      <path fill="#136073" d="M13 14h16v25H13zm44 0h16v25H57zM13 60h16v25H13zm44 0h16v25H57z"/>
+      <path d="M-4 0h96M5 42h31m14 0h30" stroke="#fffcdf" stroke-width="6"/>
+    </g>
+    <g id="barca">
+      <path fill="#15738d" d="M0 0q53 5 135-10L100 23H23z"/>
+      <path fill="#163e58" d="M-4 0q75-31 141-12-54 22-141 12"/>
+      <path fill="#fff5c8" d="M-4-2q57 5 142-12l-5 6Q53 7 0 3z"/>
+      <path fill="#f5a262" d="M25-10h18l6 8H33zm57-8h12l13 9-15 2z"/>
+      <path fill="#13617a" opacity=".65" d="m10 28 105-5-42 8 27 4-48 2z"/>
+    </g>
+  </defs>
+  <path fill="#76c2da" d="M0 0h500v270H0z"/>
+  <path fill="#fff3d3" d="m80 97 191-62 168 55v85H0z"/>
+  <use href="#casa" transform="translate(6 72)" color="#fff4d2"/>
+  <use href="#casa" transform="translate(110 91) scale(.81)" color="#f4c185"/>
+  <use href="#casa" transform="translate(216 54) scale(1.16)" color="#fff5db"/>
+  <use href="#casa" transform="translate(345 27)" color="#ffefb4"/>
+  <use href="#casa" transform="translate(446 54)" color="#fff6e2"/>
+  <path fill="#e7aa70" d="M302 159V88h198v72z"/>
+  <path fill="#fff0cd" d="M293 84h207v10H293zM0 152h500v16H0z"/>
+  <path fill="#193f50" d="M354 153v-15a30 30 0 0 1 60 0v15z"/>
+  <path fill="#35b9be" d="M0 166h500v104H0z"/>
+  <path fill="#88ddcc" d="m0 174 500-6-80 16-220-5 48 13L0 211zm0 70 209-11-87 23 267-19-99 33H0z"/>
+  <use href="#barca" transform="translate(235 179) scale(.58)"/>
+  <use href="#barca" transform="translate(460 199) scale(-.86 .86)"/>
+  <use href="#barca" transform="translate(14 218) scale(1.54)"/>
+  <path fill="#fff5df" d="m205 216 129-8-44 8zm106 38 189-21v7z"/>
+</svg>

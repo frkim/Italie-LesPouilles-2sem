@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cap au Sud — Les Pouilles en famille en 14 jours</title>
+  <meta name="description" content="Deux semaines à quatre adultes dans le sud de l’Italie. De Bari au Salento, retrouvez les visites, les trajets, le budget et un carnet à compléter.">
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="itineraire.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="accueil">
+  <svg class="icons" aria-hidden="true">
+    <symbol id="livre" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+    <symbol id="plan" viewBox="0 0 24 24"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3Zm7-3v15m6-12v15"/></symbol>
+    <symbol id="fleche" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="lieu" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="calendrier" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M7 14h1m3 0h1m3 0h1m-9 3h1m3 0h1"/></symbol>
+    <symbol id="famille" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2q0-5 7-5t7 5v2m0-18a4 4 0 0 1 0 8m2 3q4 1 4 5v2"/></symbol>
+    <symbol id="auto" viewBox="0 0 24 24"><path d="M3 18v2h3v-2m12 0v2h3v-2M2 18v-6l2-2 2-6h12l2 6 2 2v6Zm2-8h16M1 9h3m16 0h3M5 14h2m10 0h2"/></symbol>
+    <symbol id="lit" viewBox="0 0 24 24"><path d="M2 20v-7q0-2 2-2h16q2 0 2 2v7M2 17h20M4 11V5h16v6m-13 0V8h3v3m4 0V8h3v3"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#accueil"><img src="images/logo.svg" alt="" width="54" height="52">Cap au Sud</a>
+      <nav id="navigation" aria-label="Navigation principale">
+        <a href="#accueil" aria-current="location">Accueil</a>
+        <a href="#itineraire">Itinéraire</a>
+        <a href="#carte">Carte</a>
+        <a href="#trajets">Trajets</a>
+        <a href="#budget">Budget</a>
+        <a href="#infos">Infos pratiques</a>
+      </nav>
+      <button class="btn" id="ouvrir"><svg aria-hidden="true"><use href="#livre"/></svg>Mon carnet</button>
+      <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu">
+        <svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker">Italie du Sud · Road trip en famille</p>
+        <h1>Les Pouilles</h1>
+        <p class="route">Bari <svg aria-hidden="true"><use href="#fleche"/></svg> Salento <svg aria-hidden="true"><use href="#fleche"/></svg> Bari</p>
+        <div class="actions">
+          <a href="#itineraire" class="btn primary">Explorer l’itinéraire<svg aria-hidden="true"><use href="#fleche"/></svg></a>
+          <a href="#carte" class="btn outline"><svg aria-hidden="true"><use href="#plan"/></svg>Voir la carte</a>
+        </div>
+        <span class="caption"><svg aria-hidden="true"><use href="#lieu"/></svg>Polignano a Mare</span>
+      </div>
+    </section>
+    <ul class="wrap stats">
+      <li><svg aria-hidden="true"><use href="#calendrier"/></svg><div><strong>14 jours</strong>2 semaines en Italie</div></li>
+      <li><svg aria-hidden="true"><use href="#famille"/></svg><div><strong>4 adultes</strong>2 parents et leurs 2 enfants adultes</div></li>
+      <li><svg aria-hidden="true"><use href="#auto"/></svg><div><strong id="distance"></strong>En voiture de location</div></li>
+      <li><svg aria-hidden="true"><use href="#lit"/></svg><div><strong>13 nuits</strong>6 hébergements</div></li>
+    </ul>
+    <noscript>Activez JavaScript pour consulter le programme, les trajets, le budget et votre carnet.</noscript>
+    <section id="itineraire" class="wrap block">
+      <p class="kicker">L’itinéraire</p>
+      <div class="bar">
+        <h2>Les étapes du voyage</h2>
+        <div class="switch" role="group" aria-label="Affichage des étapes">
+          <button aria-label="Grille" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg></button>
+          <button aria-label="Liste" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></svg></button>
+        </div>
+      </div>
+      <div id="etapes"></div>
+    </section>
+    <section id="carte" class="wrap block">
+      <p class="kicker">Entre deux mers</p>
+      <h2>La carte du parcours</h2>
+      <p>Choisissez un numéro ou une étape pour ouvrir le programme. Le tracé relie les hébergements et le retour à Bari, sans les excursions.</p>
+      <div class="map-layout">
+        <div class="map">
+          <svg viewBox="0 0 640 420" aria-hidden="true">
+            <path fill="#bce4e4" d="M0 0h640v420H0z"/>
+            <path fill="#f1d5a4" stroke="#fff8e2" stroke-width="6" d="M0-8H90L121 24 174 39 207 65 241 75 280 98 308 128 366 150 386 168 416 177 430 171 444 183 451 201 510 237 541 266 554 301 551 320 542 332 532 367 511 399 489 385 475 368 461 340 445 330 448 307 424 282 385 262 351 258 330 237 303 226 280 232 248 215 238 188 209 212 145 245 88 320 40 411 40 430H-8"/>
+            <path fill="#f7e6c2" d="M0 52 44 80 57 135 120 126 153 164 188 182 145 224 91 294 43 378 0 389"/>
+            <g font-size="17" font-style="italic" text-anchor="middle" fill="#326875">
+              <text x="450" y="76">Mer Adriatique</text><text x="265" y="340">Mer Ionienne</text>
+            </g>
+            <g fill="#976d45" font-size="14" letter-spacing="3">
+              <text x="69" y="126" transform="rotate(22 69 126)">POUILLES</text>
+              <text x="390" y="221" transform="rotate(31 390 221)">SALENTO</text>
+            </g>
+            <path d="M169 44 274 100 245 166 355 148 424 185 486 250 548 301 510 392 455 327 486 250M355 148 274 100" stroke="#b64d2d" stroke-width="4" stroke-dasharray="7 6" fill="none" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <ol id="lieux"></ol>
+      </div>
+    </section>
+    <section id="trajets" class="wrap block">
+      <p class="kicker">Au volant</p>
+      <h2>Les trajets en voiture</h2>
+      <p>Distances et durées indicatives, retours compris, hors pauses, circulation et recherche de stationnement. Les jours 1, 2, 9 et 13 se passent sans voiture. Sur Google Maps, remplacez les centres-villes par des parkings hors ZTL.</p>
+      <div class="table-wrap" role="region" aria-label="Trajets en voiture" tabindex="0">
+        <table>
+          <thead><tr><th>Jour</th><th>Départ</th><th>Étapes et arrivée</th><th>Distance</th><th>Durée</th><th>Google Maps</th></tr></thead>
+          <tbody></tbody>
+          <tfoot><tr><th colspan="3">Total estimé</th><td id="km"></td><td id="temps"></td><td></td></tr></tfoot>
+        </table>
+      </div>
+    </section>
+    <section id="budget" class="wrap block">
+      <p class="kicker">Pour quatre adultes</p>
+      <h2>Budget estimé</h2>
+      <p>Exemple pour deux semaines en juin ou septembre, avec un aller-retour depuis la France. Les montants sont des hypothèses, pas des devis. Ajustez selon la ville de départ, les bagages, les assurances et la saison, surtout en juillet et août.</p>
+      <div class="table-wrap" role="region" aria-label="Budget familial" tabindex="0">
+        <table>
+          <thead><tr><th>Poste</th><th>Base de calcul</th><th>Pour quatre</th></tr></thead>
+          <tbody></tbody>
+          <tfoot>
+            <tr><th colspan="2">Total pour quatre</th><td id="total"></td></tr>
+            <tr><th colspan="2">Moyenne par personne</th><td id="moyenne"></td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+    <section id="infos" class="wrap block">
+      <p class="kicker">Avant de partir</p>
+      <h2>Infos pratiques</h2>
+      <p>Les dates sont libres et rien n’est réservé. Avant de choisir les vols, vérifier les jours de fermeture, les accès saisonniers et l’horaire du retour depuis Gallipoli.</p>
+      <details>
+        <summary>Formalités et santé pour quatre adultes</summary>
+        <p>Pour un court séjour, chaque ressortissant français doit avoir sa propre carte nationale d’identité ou son passeport en cours de validité. Vérifier les <a href="https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/italie/">conseils de France Diplomatie</a> et les conditions d’entrée selon la nationalité de chacun.</p>
+        <p>Demander une carte européenne d’assurance maladie par personne si éligible. Vérifier la couverture assistance et rapatriement, conserver les ordonnances et enregistrer le 112 pour les urgences.</p>
+      </details>
+      <details>
+        <summary>Affaires à prendre par personne</summary>
+        <p>Avec une lessive au jour 7 : sept hauts légers, trois bas, une tenue couvrant épaules et genoux pour les églises, du linge pour une semaine, un pull pour les grottes et un coupe-vent. Ajouter maillot, serviette, chaussures de marche antidérapantes et sandales.</p>
+        <p>Prévoir gourde, chapeau, lunettes, crème solaire, traitements, chargeur et batterie externe. Télécharger les cartes hors ligne et partager les confirmations entre les quatre téléphones.</p>
+      </details>
+      <details>
+        <summary>Hébergements : 13 nuits à réserver</summary>
+        <p>Bari (2), Monopoli (2), Locorotondo (3), Lecce (2), Otrante (2) et Gallipoli (2). Pour quatre adultes, demander deux vraies chambres, un lit double et deux lits simples. Confirmer la climatisation dans chaque chambre, le linge, le ménage et la taxe de séjour par adulte.</p>
+        <p>Réserver en priorité le trullo avec lave-linge. À partir de Monopoli, chercher un parking accessible sans traverser le centre. Les jours de transfert, convenir d’une consigne avec l’hôte pour ne pas laisser de bagages dans la voiture.</p>
+      </details>
+      <details>
+        <summary>Train, location de voiture et zones à trafic limité</summary>
+        <p>Consulter <a href="https://www.ferrotramviaria.it/en-GB/from-airport">Ferrotramviaria</a> pour les trains aéroport–Bari Centrale des jours 1 et 3. Louer ensuite à l’aéroport jusqu’au jour 14. Comparer le volume du coffre pour quatre valises, la franchise, le dépôt de garantie, la carte de paiement exigée et les éventuels frais de jeune conducteur.</p>
+        <p>Prendre le permis de chaque conducteur inscrit. Les panneaux « Zona Traffico Limitato » signalent des centres à accès réglementé, parfois contrôlés par caméra. Sans autorisation confirmée pour votre plaque, rester à l’extérieur, même si le GPS propose de traverser.</p>
+      </details>
+      <details>
+        <summary>Visites, sorties en mer et baignade</summary>
+        <p>Choisir à l’avance le parcours et la langue aux <a href="https://www.grottedicastellana.it/en/information/timetables-and-prices/">grottes de Castellana</a>. Pour le bateau à Polignano, vérifier les conditions d’annulation en cas de vent. À <a href="https://riservaditorreguaceto.it/">Torre Guaceto</a>, vérifier les navettes saisonnières et respecter le balisage : baignade interdite en zone A.</p>
+        <p>Visiter les bourgs tôt, prévoir de l’eau et une pause à l’ombre à midi. Sur la côte, respecter les fermetures de sentiers et les drapeaux de plage. En cas de mer agitée, privilégier les musées et les ateliers.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap bar"><a href="#accueil" class="brand"><img src="images/logo.svg" width="44" height="42" alt="">Cap au Sud</a><a href="#accueil">Retour en haut ↑</a></footer>
+  <dialog id="etape" aria-labelledby="titre-etape">
+    <button class="close" aria-label="Fermer">×</button>
+    <div id="programme"></div>
+    <div class="actions"><button class="btn" id="avant">Précédente</button><button class="btn primary" id="apres">Étape suivante</button></div>
+  </dialog>
+  <dialog id="carnet" aria-labelledby="titre-carnet">
+    <button class="close" aria-label="Fermer">×</button>
+    <p class="kicker">Les Pouilles</p>
+    <h2 id="titre-carnet">Mon carnet</h2>
+    <label for="jour">Ma journée</label>
+    <select id="jour"></select>
+    <div id="recap"></div>
+    <label for="note">Mes notes et souvenirs</label>
+    <textarea id="note" rows="5" placeholder="Une rencontre, une bonne adresse, notre moment préféré…"></textarea>
+    <p role="status" id="statut"></p>
+    <button id="imprimer" class="btn">Imprimer les 14 jours avec mes notes</button>
+  </dialog>
+  <section id="papier">
+    <h2>Les Pouilles en famille</h2>
+    <p>Bari → Salento → Bari · 14 jours · 13 nuits · 4 adultes</p>
+    <div></div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 270">
+  <defs>
+    <g id="arches">
+      <path fill="#814e41" d="M0 0v-34a17 17 0 0 1 34 0V0z"/>
+      <path fill="#c37c50" d="M5 0v-31q0-17 19-17Q8-45 12-26V0z"/>
+      <path fill="#ffe3a4" d="M-8 0v-36h9V0zm-4-39H5v6h-17z"/>
+    </g>
+    <g id="tour">
+      <path fill="#ffc880" d="M0 0h62v58H0z"/>
+      <path fill="#c2764c" d="M0 0l-15 11v47H0z"/>
+      <path fill="#fff1b9" d="M-5 0h72v6H-5zM4 9h6v42H4zm48 0h6v42h-6z"/>
+      <path fill="#96533f" d="M20 45V26a11 11 0 1 1 22 0v19z"/>
+    </g>
+  </defs>
+  <path fill="#7ab7c7" d="M0 0h500v270H0z"/>
+  <path fill="#ffe0a3" d="M0 141h500v129H0z"/>
+  <path fill="#da8650" d="m0 88 500 68v72H0z"/>
+  <path fill="#ffcb84" d="m0 91 500 68v16L0 109z"/>
+  <use href="#tour" x="353" y="66"/><use href="#tour" x="353" y="122"/><use href="#tour" x="353" y="178"/>
+  <use href="#tour" transform="translate(362 29) scale(.7)"/>
+  <path fill="#8c5841" d="m357 30 27-30 26 30z"/>
+  <path fill="#ffcc82" d="M95 234V122h49l61-54 61 54h49v112z"/>
+  <path fill="#fff1be" d="m125 126 80-71 81 71h-15l-66-55-64 55zm-38 3h236v11H87zm8 42h220v8H95z"/>
+  <circle cx="205" cy="105" r="18" fill="#96533f" stroke="#fff1be" stroke-width="7"/>
+  <path stroke="#ffd58c" stroke-width="3" d="M205 88v34m-17-17h34m-29-12 24 24m-24 0 24-24"/>
+  <path stroke="#fff1be" stroke-width="11" d="M110 131v103m39-103v103m112-103v103m39-103v103"/>
+  <path fill="#664139" d="M182 235v-38a23 23 0 0 1 46 0v38z"/>
+  <use href="#arches" x="17" y="228"/><use href="#arches" x="58" y="228"/>
+  <use href="#arches" x="433" y="228"/><use href="#arches" x="474" y="228"/>
+  <path fill="#ba704c" d="M0 228h88l152 42H0zm304 42 111-42h85v42z"/>
+  <path fill="#175064" d="m265 58 15 3 9-12-7 18zm33-23 13 3 10-11-8 17z"/>
+</svg>

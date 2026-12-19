@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 270">
+  <defs>
+    <g id="trullo">
+      <path fill="#fff7de" d="M-76 2H76v110H-76z"/>
+      <path fill="#e0b78e" d="M-76 2H76v15H-45v95h-31z"/>
+      <path fill="#315c67" d="M-19 112V58a19 19 0 0 1 38 0v54z"/>
+      <path fill="#47606b" d="M-88 4Q-52-26 0-114 57-24 88 4Z"/>
+      <path fill="#294b5b" d="M-88 4Q-52-26 0-114-23-26-45 4z"/>
+      <path fill="none" stroke="#94a399" stroke-width="3" d="M-71-12H71M-59-26H59M-48-40H48M-38-54H38M-28-68H28M-18-82H18"/>
+      <path fill="#fffbed" d="M-12-94 0-121l12 27z"/>
+      <circle cy="-117" r="6" fill="#fffbed"/>
+    </g>
+    <path id="tree" fill="#25544c" d="M0 0Q-27-21 0-157 26-22 0 0"/>
+  </defs>
+  <path fill="#9cd5d0" d="M0 0h500v270H0z"/>
+  <circle cx="395" cy="67" r="40" fill="#ffdf82"/>
+  <path fill="#83a465" d="M0 134Q121 81 254 136T500 111V270H0z"/>
+  <path fill="#b6b853" d="M0 128Q138 178 341 143T500 171V270H0z"/>
+  <use href="#tree" x="74" y="211"/><use href="#tree" x="445" y="209"/>
+  <use href="#tree" transform="translate(468 200) scale(.74)"/>
+  <use href="#trullo" transform="translate(145 148) scale(.68)"/>
+  <use href="#trullo" transform="translate(366 136) scale(.77)"/>
+  <use href="#trullo" transform="translate(251 137)"/>
+  <path fill="#f4cf88" d="M234 240q-96 13-104 30h211l-73-30z"/>
+  <path fill="#315e4e" d="M0 157q51-10 63 35 56-38 75 6 62-23 64 35L0 270zm500 16q-56-28-73 11-33-28-64 17-54-11-54 41l191 28z"/>
+  <path fill="none" stroke="#da5251" stroke-width="17" stroke-dasharray="3 19" stroke-linecap="round" d="m0 192 133 24 38-13m174 29 96-37 70 21"/>
+</svg>
